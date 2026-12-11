@@ -60,7 +60,7 @@ single-cell data.
 ### Background
 
 - PhD (Dr. rer. nat.) in Biology, University of Göttingen, research at the German Primate Center
-  ([thesis](https://doi.org/10.53846/goediss-4624))
+  ([thesis](https://doi.org/10.53846/goediss-12431))
 - Marie Skłodowska-Curie Fellow, low-input and single-cell DNA methylation sequencing,
   with a secondment at the Babraham Institute, Cambridge
 - Postdoctoral researcher, Sahlgrenska Cancer Center, University of Gothenburg (ChIP-seq, sarcoma)
