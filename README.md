@@ -2,8 +2,9 @@
 
 **Application Scientist and Technical Support Scientist | PhD in Biology | Stockholm, Sweden**
 
-Single-cell genomics, spatial transcriptomics and multiomics, with five years of
-customer-facing application and technical support across Europe, North America and Asia.
+I help scientists get their single-cell, NGS and cell-based experiments to work, from
+sample preparation through to the data. Five years of customer-facing application support,
+technical support and training across Europe, North America and Asia.
 Fifteen years across academia and biotech. Postdoctoral work at Karolinska Institutet
 leading single-cell RNA-seq and spatial transcriptomics projects, and most recently
 Application Manager at BioLamina, supporting academic, biotech, pharma and cell therapy
