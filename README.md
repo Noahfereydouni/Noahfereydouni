@@ -68,6 +68,9 @@ single-cell data.
 - Application Manager, BioLamina, Stockholm (stem cell culture, cell therapy, customer support)
 - Published in *Science Advances*, the *Journal of Experimental Medicine*, *Reproduction*,
   *Stem Cells International* and the *International Journal of Cancer*
+- Over 20 conference abstracts and posters at ISSCR, GSCN, ISCT, FSSCR, IPITA, iPS Zurich
+  and the ECM Pharmacology Congress, ten of them as first author
+  ([list](https://noahfereydouni.github.io/))
 
 ---
 
@@ -75,6 +78,7 @@ single-cell data.
 
 - LinkedIn: [noah-fereydouni](https://www.linkedin.com/in/noah-fereydouni/)
 - ORCID: [0000-0002-1786-4337](https://orcid.org/0000-0002-1786-4337)
+- Google Scholar: [Noah Fereydouni](https://scholar.google.com/citations?user=2qNmr2IAAAAJ)
 - Zenodo: [10.5281/zenodo.22172961](https://doi.org/10.5281/zenodo.22172961)
 
 📍 Stockholm, Sweden. EU citizen, open to relocation within Europe.
