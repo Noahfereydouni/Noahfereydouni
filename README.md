@@ -1,6 +1,6 @@
 # Noah Fereydouni
 
-**Application Scientist and Technical Support Scientist | PhD in Biology | Stockholm, Sweden**
+**Application Scientist and Technical Support Scientist | Single-Cell, Spatial, Multiomics & NGS | PhD in Biology | Stockholm, Sweden**
 
 I help scientists get their single-cell, NGS and cell-based experiments to work, from
 sample preparation through to the data. Five years of customer-facing application support,
