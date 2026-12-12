@@ -40,6 +40,16 @@ cutoff that suits PBMCs is wrong for heart or kidney.
 
 `Python` `scanpy` `Scrublet` `matplotlib`
 
+**[single-cell-course](https://github.com/Noahfereydouni/single-cell-course)**
+
+A free, hands-on course in single-cell RNA-seq analysis. Seven short lessons take one public
+10x PBMC data set from the raw count table to annotated cell types and differential
+expression, each lesson written twice, in Python with Scanpy and in R with Seurat. The cell
+type labels are checked against surface protein measured on the same cells, and every
+notebook is saved with its outputs so it can be read on GitHub without running anything.
+
+`Python` `Scanpy` `R` `Seurat` `CITE-seq`
+
 **AI-assisted literature capture tool** (private)
 
 A Python pipeline applying a focus-count NLP approach to about a thousand publications and
