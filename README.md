@@ -75,7 +75,9 @@ Planned next: `scVI` and `totalVI`, and graph neural network approaches for sing
   with a secondment at the Babraham Institute, Cambridge
 - Postdoctoral researcher, Sahlgrenska Cancer Center, University of Gothenburg (ChIP-seq, sarcoma)
 - Postdoctoral researcher, Karolinska Institutet (single-cell RNA-seq, spatial transcriptomics, CITE-seq)
-- Application Manager, BioLamina, Stockholm (stem cell culture, cell therapy, customer support)
+- Application Manager, BioLamina, Stockholm (stem cell culture, cell therapy, customer support).
+  About twenty published application notes, overviews, guidelines and protocols, including a
+  white paper on ocular cell culture ([full list](https://noahfereydouni.github.io/biolamina.html))
 - Published in *Science Advances*, the *Journal of Experimental Medicine*,
   *Stem Cells International* and the *International Journal of Cancer*
 - Over 20 conference abstracts and posters at ISSCR, GSCN, ISCT, FSSCR, IPITA, iPS Zurich
