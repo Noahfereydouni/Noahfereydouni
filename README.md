@@ -1,6 +1,6 @@
 # Noah Fereydouni
 
-**Application Scientist and Technical Support Scientist | Single-Cell, Spatial, Multiomics & NGS | PhD in Biology | Stockholm, Sweden**
+**Application Scientist and Technical Support Scientist | Single-Cell, Spatial, Multiomics & NGS | Data Analysis in R and Python | Training and Teaching | PhD in Biology**
 
 I help scientists get their single-cell, NGS and cell-based experiments to work, from
 sample preparation through to the data. Five years of customer-facing application support,
@@ -63,8 +63,7 @@ how research attention shifts over time.
 `R` `Python` `Seurat` `DESeq2` `clusterProfiler` `Harmony` `scanpy` `Cell Ranger` `Bismark`
 `enrichR` `Power BI` `Tableau`
 
-Currently extending into `scVI` and `totalVI` and graph neural network approaches for
-single-cell data.
+Planned next: `scVI` and `totalVI`, and graph neural network approaches for single-cell data.
 
 ---
 
@@ -77,7 +76,7 @@ single-cell data.
 - Postdoctoral researcher, Sahlgrenska Cancer Center, University of Gothenburg (ChIP-seq, sarcoma)
 - Postdoctoral researcher, Karolinska Institutet (single-cell RNA-seq, spatial transcriptomics, CITE-seq)
 - Application Manager, BioLamina, Stockholm (stem cell culture, cell therapy, customer support)
-- Published in *Science Advances*, the *Journal of Experimental Medicine*, *Reproduction*,
+- Published in *Science Advances*, the *Journal of Experimental Medicine*,
   *Stem Cells International* and the *International Journal of Cancer*
 - Over 20 conference abstracts and posters at ISSCR, GSCN, ISCT, FSSCR, IPITA, iPS Zurich
   and the ECM Pharmacology Congress, ten of them as first author
@@ -92,5 +91,5 @@ single-cell data.
 - Google Scholar: [Noah Fereydouni](https://scholar.google.com/citations?user=2qNmr2IAAAAJ)
 - Zenodo: [10.5281/zenodo.22172961](https://doi.org/10.5281/zenodo.22172961)
 
-📍 Stockholm, Sweden. EU citizen, open to relocation within Europe.
+📍 Stockholm, Sweden. EU citizen, open to relocation in Europe and beyond.
 📧 noah.fereydouni@gmail.com
